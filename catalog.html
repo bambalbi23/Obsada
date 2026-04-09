@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+    />
+    <title>Евро обсада</title>
+  </head>
+  <body>
+    <header class="header header--catalog">
+      <div class="top-line--dark">
+        <div class="container">
+          <div class="top-line__left">
+            <div class="top-line__work-time">
+              <span>Пн-Пт: с 10:00 до 18:00</span>
+              <span>Сб-Вс: Дежурный режим</span>
+            </div>
+            <div class="top-line__contacts">
+              <a href="tel:+74956402486" class="top-line__phone"
+                >8 (495) 640-24-86</a
+              >
+              <a href="#" class="top-line__callback" id="js-open-callback"
+                >Обратный звонок</a
+              >
+            </div>
+          </div>
+          <div class="top-line__right">
+            <div class="top-line__search">
+              <input
+                type="text"
+                placeholder="Поиск..."
+                class="top-line__search-input"
+              />
+              <img
+                src="icons/search-icon.png"
+                alt="Поиск"
+                class="top-line__search-icon"
+              />
+              <div class="top-line__search-underline"></div>
+            </div>
+            <a href="#" class="top-line__login">
+              <span>Вход</span>
+              <img
+                src="icons/login.png"
+                alt="Логин"
+                class="top-line__login-icon"
+              />
+              <span class="top-line__login-line"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="main-menu">
+        <div class="container">
+          <nav class="main-menu__nav main-menu__nav--left">
+            <ul class="main-menu__list">
+              <li class="main-menu__item main-menu__item--has-dropdown">
+                <a href="#" class="main-menu__link">О компании</a>
+                <ul class="dropdown">
+                  <li class="dropdown__item">
+                    <a href="#">Свидетельство</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Сертификаты</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Партнеры</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Гарантии</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Новости</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Вакансии</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Каталог</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Сотрудничество</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Услуги</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="main-menu__center">
+            <a href="/" class="main-menu__logo-link">
+              <img
+                src="img/logo.png"
+                alt="ЕВРООБСАДА"
+                class="main-menu__logo-img"
+              />
+            </a>
+          </div>
+          <nav class="main-menu__nav main-menu__nav--right">
+            <ul class="main-menu__list">
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Наши работы</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Производство</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Обсада</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Контакты</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <div class="page-wrapper">
+      <section class="page-intro">
+        <div class="container">
+          <div class="page-intro__breadcrumbs">
+            <a href="#">Главная</a>
+            <span>◦</span>
+            <span>Каталог</span>
+          </div>
+          <h1 class="page-intro__title">Каталог</h1>
+        </div>
+      </section>
+
+      <section class="catalog">
+        <div class="container">
+          <div class="catalog__wrapper">
+            <aside class="catalog-filter">
+              <form class="catalog-filter__form">
+                <div class="catalog-filter__block">
+                  <h3 class="catalog-filter__title">Цена:</h3>
+                  <div class="catalog-filter__content">
+                    <div class="catalog-filter__price">
+                      <div class="catalog-filter__price-field">
+                        <span>от</span>
+                        <input type="text" class="price-input" />
+                      </div>
+                      <div class="catalog-filter__price-field">
+                        <span>до</span>
+                        <input type="text" class="price-input" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="catalog-filter__block">
+                  <h3 class="catalog-filter__title">Вид обсады:</h3>
+                  <div class="catalog-filter__content">
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Т - образная</span>
+                    </label>
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>П - образная</span>
+                    </label>
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Черновая</span>
+                    </label>
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Арочная</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="catalog-filter__block">
+                  <h3 class="catalog-filter__title">Для домов:</h3>
+                  <div class="catalog-filter__content">
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Из оцилиндрованного бревна</span>
+                    </label>
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Из рубленного бревна</span>
+                    </label>
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Из бруса</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="catalog-filter__block">
+                  <h3 class="catalog-filter__title">Тип обсады:</h3>
+                  <div class="catalog-filter__content">
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Из массива сосны</span>
+                    </label>
+                    <label class="catalog-filter__option">
+                      <input type="checkbox" />
+                      <span>Клееная обсада</span>
+                    </label>
+                  </div>
+                </div>
+                <button type="submit" class="catalog-filter__btn">
+                  Применить
+                </button>
+                <button class="catalog-filter__reset">✕</button>
+              </form>
+            </aside>
+            <div class="catalog-content">
+              <div class="catalog-toolbar">
+                <div class="catalog-toolbar__left">
+                  <span>Сортировать по:</span>
+                  <div
+                    class="catalog-toolbar__select-wrapper catalog-toolbar__select-wrapper--sort"
+                  >
+                    <button
+                      class="catalog-toolbar__sort catalog-toolbar__sort--desc"
+                    >
+                      ЦЕНА
+                    </button>
+                  </div>
+                </div>
+                <div class="catalog-toolbar__right">
+                  <span>Показать:</span>
+                  <div class="catalog-toolbar__select-wrapper">
+                    <select class="catalog-toolbar__select">
+                      <option>20</option>
+                      <option>40</option>
+                      <option>60</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="catalog-grid">
+                <div class="catalog-card">
+                  <div class="catalog-card__label">ХИТ</div>
+                  <a href="#" class="catalog-card__link">
+                    <div class="catalog-card__image">
+                      <img src="img/catalog/t-obraznaya.png" alt="Обсада" />
+                    </div>
+                    <div class="catalog-card__body">
+                      <h3 class="catalog-card__title">
+                        Чистовая Т - образная <br />
+                        обсада 65 мм (стойка)
+                      </h3>
+                      <div class="catalog-card__price">637 руб</div>
+                    </div>
+                  </a>
+                </div>
+                <div class="catalog-card">
+                  <div class="catalog-card__label">ХИТ</div>
+                  <a href="#" class="catalog-card__link">
+                    <div class="catalog-card__image">
+                      <img src="img/catalog/p-obraznaya.png" alt="Обсада" />
+                    </div>
+                    <div class="catalog-card__body">
+                      <h3 class="catalog-card__title">
+                        Т - образная обсада 65 мм (стойка)
+                      </h3>
+                      <div class="catalog-card__price">637 руб</div>
+                    </div>
+                  </a>
+                </div>
+                <div class="catalog-card">
+                  <a href="#" class="catalog-card__link">
+                    <div class="catalog-card__image">
+                      <img
+                        src="img/catalog/chistovaya-obsada.png"
+                        alt="Обсада"
+                      />
+                    </div>
+                    <div class="catalog-card__body">
+                      <h3 class="catalog-card__title">
+                        чистовая обсада 65 мм <br />
+                        (вершник)
+                      </h3>
+                      <div class="catalog-card__price">637 руб</div>
+                    </div>
+                  </a>
+                </div>
+                <div class="catalog-card">
+                  <a href="#" class="catalog-card__link">
+                    <div class="catalog-card__image">
+                      <img src="img/catalog/t-obraznaya.png" alt="Обсада" />
+                    </div>
+                    <div class="catalog-card__body">
+                      <h3 class="catalog-card__title">
+                        Чистовая Т - образная <br />
+                        обсада 65 мм (стойка)
+                      </h3>
+                      <div class="catalog-card__price">637 руб</div>
+                    </div>
+                  </a>
+                </div>
+                <div class="catalog-card">
+                  <div class="catalog-card__label">ХИТ</div>
+                  <a href="#" class="catalog-card__link">
+                    <div class="catalog-card__image">
+                      <img src="img/catalog/p-obraznaya.png" alt="Обсада" />
+                    </div>
+                    <div class="catalog-card__body">
+                      <h3 class="catalog-card__title">
+                        Т - образная обсада 65 мм (стойка)
+                      </h3>
+                      <div class="catalog-card__price">637 руб</div>
+                    </div>
+                  </a>
+                </div>
+                <div class="catalog-card">
+                  <div class="catalog-card__label">ХИТ</div>
+                  <a href="#" class="catalog-card__link">
+                    <div class="catalog-card__image">
+                      <img
+                        src="img/catalog/chistovaya-obsada.png"
+                        alt="Обсада"
+                      />
+                    </div>
+                    <div class="catalog-card__body">
+                      <h3 class="catalog-card__title">
+                        чистовая обсада 65 мм <br />
+                        (вершник)
+                      </h3>
+                      <div class="catalog-card__price">637 руб</div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="catalog-pagination">
+                <a
+                  href="#"
+                  class="catalog-pagination__item catalog-pagination__item--prev"
+                  >‹</a
+                >
+                <a href="#" class="catalog-pagination__item">1</a>
+                <a href="#" class="catalog-pagination__item is-active">2</a>
+                <a href="#" class="catalog-pagination__item">3</a>
+                <a href="#" class="catalog-pagination__item">4</a>
+                <a href="#" class="catalog-pagination__item">5</a>
+                <a href="#" class="catalog-pagination__item">6</a>
+                <a href="#" class="catalog-pagination__item">7</a>
+                <a
+                  href="#"
+                  class="catalog-pagination__item catalog-pagination__item--next"
+                  >›</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="t-obsada">
+      <div class="container">
+        <div class="t-obsada__top">
+          <div class="t-obsada__left">
+            <h3 class="t-obsada__title">ОСОБЕННОСТИ Т-ОБРАЗНОЙ ОБСАДЫ</h3>
+          </div>
+          <div class="t-obsada__right">
+            <p>
+              Вариант Т-образной обсады появился не так давно, инициатором
+              такого способа установки обсадной коробки являются заводы
+              производители "сборных домов"из бруса или бревна. Дело в том,что
+              на производстве проще и экономически выгоднее выбирать паз
+              (выемку) в стенах, нежели формировать шип (выступ).<br />
+              Технология Т-образной обсады производиться при помощи специально
+              изготовленного клееного бруса, в зависимости от толщины стен,
+              толщина бруса может варьироваться от 65 мм до 140 мм и шириной от
+              100 до 500 мм. В стойках обсадной коробки на производстве делается
+              паз глубиной 1,5-2 см и в него вклеивается брусок 40х50 мм,
+              выступающий на 30 мм, таким образом в сечении такая деталь обсады
+              имеет форму схожую с буквой " Т ".
+            </p>
+          </div>
+        </div>
+        <div class="t-obsada__images">
+          <div class="t-obsada__image">
+            <img src="/img/catalog/t-obsada-1.png" alt="" />
+            <div class="t-obsada__watermark">
+              ООО "Русобсада" 8(495) 649-40-46
+            </div>
+          </div>
+          <div class="t-obsada__image">
+            <img src="/img/catalog/t-obsada-2.png" alt="" />
+            <div class="t-obsada__watermark">
+              ООО "Русобсада" 8(495) 649-40-46
+            </div>
+          </div>
+          <div class="t-obsada__image">
+            <img src="/img/catalog/t-obsada-3.png" alt="" />
+            <div class="t-obsada__watermark">
+              ООО "Русобсада" 8(495) 649-40-46
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<footer class="footer">
+      <div class="footer__logo-box">
+        <img src="img/logo.png" alt="" />
+      </div>
+      <div class="container">
+        <div class="footer__row">
+          <nav class="footer__nav">
+            <a href="#">О компании</a>
+            <a href="#">Продукция</a>
+            <a href="#">Наши работы</a>
+            <a href="#">Услуги</a>
+            <a href="#">Производство</a>
+            <a href="#">Сотрудничество</a>
+            <a href="#">Обсада</a>
+          </nav>
+          <div class="footer__contacts">
+            <div class="footer__info">
+              <div class="footer__phone">8 (495) 640-24-86</div>
+              <a href="mailto:mail@evroobsada.ru" class="footer__email">
+                mail@evroobsada.ru
+              </a>
+            </div>
+            <div class="footer__socials">
+              <a href="#"><img src="icons/footer/wa.png" alt="" /></a>
+              <a href="#"><img src="icons/footer/tg.png" alt="" /></a>
+              <a href="#"><img src="icons/footer/vk.png" alt="" /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="callback-modal" id="callbackModal">
+      <div class="callback-modal__overlay"></div>
+      <div class="callback-modal__content">
+        <button class="callback-modal__close" id="callbackClose">×</button>
+        <h2 class="callback-modal__title">
+          <span>ОБРАТНЫЙ ЗВОНОК</span>
+        </h2>
+        <form class="callback-form">
+          <div class="callback-input">
+            <img
+              src="icons/user.png"
+              alt=""
+              class="callback-input__icon callback-input__icon--user"
+            />
+            <input type="text" placeholder="Ваше ФИО" />
+          </div>
+          <div class="callback-input">
+            <img
+              src="icons/tel.png"
+              alt=""
+              class="callback-input__icon callback-input__icon--tel"
+            />
+            <input type="tel" placeholder="Телефон" />
+          </div>
+          <label class="callback-checkbox">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            Принимаю политику конфиденциальности
+          </label>
+          <button type="submit" class="callback-btn">ОТПРАВИТЬ</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

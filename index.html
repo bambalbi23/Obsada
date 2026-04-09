@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/main.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+    />
+    <title>Евро обсада</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="top-line">
+        <div class="container">
+          <div class="top-line__left">
+            <div class="top-line__work-time">
+              <span>Пн-Пт: с 10:00 до 18:00</span>
+              <span>Сб-Вс: Дежурный режим</span>
+            </div>
+            <div class="top-line__contacts">
+              <a href="tel:+74956402486" class="top-line__phone"
+                >8 (495) 640-24-86</a
+              >
+              <a href="#" class="top-line__callback" id="js-open-callback"
+                >Обратный звонок</a
+              >
+            </div>
+          </div>
+          <div class="top-line__right">
+            <div class="top-line__search">
+              <input
+                type="text"
+                placeholder="Поиск.."
+                class="top-line__search-input"
+              />
+              <img
+                src="icons/search-icon.png"
+                alt="Поиск"
+                class="top-line__search-icon"
+              />
+              <div class="top-line__search-underline"></div>
+            </div>
+            <a href="#" class="top-line__login">
+              <span>Вход</span>
+              <img
+                src="icons/login.png"
+                alt="Логин"
+                class="top-line__login-icon"
+              />
+              <span class="top-line__login-line"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="main-menu">
+        <div class="container">
+          <nav class="main-menu__nav main-menu__nav--left">
+            <ul class="main-menu__list">
+              <li class="main-menu__item main-menu__item--has-dropdown">
+                <a href="#" class="main-menu__link">О компании</a>
+                <ul class="dropdown">
+                  <li class="dropdown__item">
+                    <a href="#">Свидетельство</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Сертификаты</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Партнеры</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Гарантии</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Новости</a>
+                  </li>
+                  <li class="dropdown__item">
+                    <a href="#">Вакансии</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Продукция</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Сотрудничество</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Услуги</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="main-menu__center">
+            <a href="/" class="main-menu__logo-link">
+              <img
+                src="img/logo.png"
+                alt="ЕВРООБСАДА"
+                class="main-menu__logo-img"
+              />
+            </a>
+          </div>
+          <nav class="main-menu__nav main-menu__nav--right">
+            <ul class="main-menu__list">
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Наши работы</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Производство</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Обсада</a>
+              </li>
+              <li class="main-menu__item">
+                <a href="#" class="main-menu__link">Контакты</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="hero">
+        <div class="hero__content container">
+          <div class="hero__content-underline"></div>
+          <h1>ОБСАДА, ОКНА, ДВЕРИ, НАЛИЧНИКИ</h1>
+          <h2>
+            КОМПЛЕКСНОЕ ОСТЕКЛЕНИЕ <br />
+            ДЕРЕВЯННЫХ ДОМОВ
+          </h2>
+        </div>
+      </div>
+      <div class="bottom-blocks">
+        <div class="block">
+          <div class="icon">
+            <img src="icons/1.png" alt="Icon 1" />
+          </div>
+          <div class="texts">
+            <div class="title">Рассчитать обсаду</div>
+            <div class="subtitle">от размера окон</div>
+          </div>
+        </div>
+        <div class="block">
+          <div class="icon">
+            <img src="icons/2.png" alt="Icon 2" />
+          </div>
+          <div class="texts">
+            <div class="title">Рассчитать обсаду</div>
+            <div class="subtitle">от размера проемов</div>
+          </div>
+        </div>
+        <div class="block">
+          <div class="icon">
+            <img src="icons/3.png" alt="Icon 3" />
+          </div>
+          <div class="texts">
+            <div class="title">Рассчитать обсаду</div>
+            <div class="subtitle">по точным размерам</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="big-blocks">
+      <div class="big-block">
+        <div class="big-block__left">
+          <div class="big-block__overlay">
+            <h2 class="big-block__company">ООО Еврообсада</h2>
+            <h3 class="big-block__title">
+              Безграничная страсть<br />
+              к совершенству<br />
+              и безупречное качество<br />
+              работ!
+            </h3>
+          </div>
+        </div>
+        <div class="big-block__right">
+          <div class="big-block__content">
+            <p class="big-block__description big-block__description--lead">
+              ООО «ЕвроОбсада» с 2011 года занимается производством и установкой
+              обсады любой сложности, окон и дверей; изготовлением, покраской
+              наличников и окосячки в заводских условиях, доставкой и монтажом
+              (демонтажом) готовых изделий
+            </p>
+            <p class="big-block__description big-block__description--secondary">
+              Наша компания изготавливает только высококачественную продукцию,
+              соблюдая все строительные нормы и проходит контроль качества на
+              каждой стадии производства. Многолетний опыт позволяет нам быть
+              уверенными в безупречном качестве нашей продукции.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="feature">
+        <div class="feature__image">
+          <img src="img/obsad.png" alt="" />
+        </div>
+
+        <div class="feature__content">
+          <div class="feature__badge">Обсада</div>
+          <p class="feature__description">
+            Обсада – это коробчатая конструкция, которая устанавливается в
+            местах примыкания оконных и дверных блоков к деревянным стенам.
+            Простая и надежная конструкция окосячки (обсады) обеспечивает:
+          </p>
+          <p class="feature__description">
+            дополнительную устойчивость стенам из оцилиндрованных бревен или
+            бруса в области прорезанных проемов
+          </p>
+          <p class="feature__description">
+            уменьшение нагрузки на оконную раму (дверной короб), что может
+            привести к прогибу и разрушению оконного или дверного блока
+          </p>
+          <p class="feature__description">
+            предотвращение перекоса наружных стен, образования в них щелей и
+            зазоров
+          </p>
+        </div>
+      </div>
+
+      <div class="windows">
+        <div class="windows__content">
+          <div class="windows__badge">окна</div>
+          <p class="windows__description">
+            Применение инноваций в обработке древесины и использование
+            технологии клееного бруса позволили создавать деревянные евроокна,
+            которые по эксплуатационным характеристикам не уступают, а во многих
+            случаях превосходят аналоги из металлопластика. Поэтому владельцы
+            жилых и коммерческих помещений все чаще возвращаются к идее
+            установки деревянных окон со стеклопакетами, отдавая предпочтение
+            экологичным и долговечным натуральным материалам.
+          </p>
+        </div>
+        <div class="windows__image">
+          <img src="img/windows.png" alt="" />
+        </div>
+      </div>
+
+      <div class="painting">
+        <div class="painting__image">
+          <img src="img/painting.png" alt="" />
+        </div>
+        <div class="painting__content">
+          <div class="painting__badge">покраска</div>
+          <p class="painting__description">
+            Покраска деталей обсады производится нами в производственных
+            условиях, выполняется нашими специалистами, знающими толк в
+            обращении с материалом, структурой дерева и лакокрасочными
+            материалами. <br />
+            Прежде чем красить обсаду, мы производим шлифовку лицевой
+            поверхности, после грунтуем детали обсады, производим промежуточную
+            шлифовку для устранения поднятого ворса, после чего производим
+            промежуточный и финишный слой окрашивания. Окрашивается обсада в 2-3
+            слоя в зависимости от выбранного цвета и лакокрасочного материала.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="partners">
+      <div class="container">
+        <div class="partners__header">
+          <div class="partners__line"></div>
+          <h2 class="partners__title">НАШИ ПАРТНЕРЫ</h2>
+          <div class="partners__line"></div>
+        </div>
+        <a href="#" class="partners__link">Смотреть все</a>
+        <div class="partners__slider swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-1.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-2.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-3.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-4.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-5.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-6.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-7.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-8.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-9.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide partners__item">
+              <div class="partners__card">
+                <img
+                  src="img/partner/partner-10.png"
+                  alt="Компания 1"
+                  class="partners__logo"
+                />
+                <div class="partners__divider"></div>
+                <div class="partners__name">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum
+                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-scrollbar"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="container">
+        <div class="news__header">
+          <div class="news__line"></div>
+          <h2 class="news__title">НОВОСТИ</h2>
+          <div class="news__line"></div>
+        </div>
+        <a href="#" class="news__link">Смотреть все</a>
+        <div class="news__slider swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-1.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">Браширование</h3>
+                  <p class="news__text">
+                    Браширование-технологический прием обработки древесины при
+                    котором строганную поверхность обрабатывают...
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-2.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">НОВАЯ ОКОННАЯ СИСТЕМА MELKE</h3>
+                  <p class="news__text">
+                    Иновационный оконный ПВХ профиль Melke - стандарт
+                    высочайшего качества!... Уплотнение MELKE выполнено из
+                    лучшего…
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-3.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">ПРОИЗВОДСТВО ОБСАДЫ ИЗ СОСНЫ</h3>
+                  <p class="news__text">
+                    Наша компания наладила производство обсадных коробок из
+                    сосны. Они изготовляются из отборной древесины,…
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-4.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">Экскаватор-гигант</h3>
+                  <p class="news__text">
+                    Мощный гусеничный экскаватор Volvo EC950E приступил к
+                    разработке котлована под новый жилой комплекс в районе
+                    Северное Бутово. Техника уже вынула более 2000 м³ грунта за
+                    первые сутки.
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-5.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">Мегасамосвал</h3>
+                  <p class="news__text">
+                    Новый 60-тонный карьерный самосвал Bell B60E прибыл на
+                    площадку крупного инфраструктурного проекта в Подмосковье
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-6.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">Чакра-краны в Конохе</h3>
+                  <p class="news__text">
+                    В Деревне Скрытого Листа представили новую технологию
+                    строительства — краны, питаемые чакрой. Машины с голубыми
+                    энергетическими ядрами поднимают многотонные балки за
+                    секунды без топлива.
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-7.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">Gbrat запущен</h3>
+                  <p class="news__text">
+                    представили революционную строительную технологию Gbrat —
+                    автономный экскаватор с эфирным приводом. Машина за
+                    считанные минуты возводит укрепления и башни из эфирного
+                    камня
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-8.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">Модульный прорыв</h3>
+                  <p class="news__text">
+                    Представлена новая технология быстрой сборки стильных
+                    деревянных домов — готовые модули из CLT-панелей соединяются
+                    за 2–3 дня без тяжёлой техники.
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+            <div class="swiper-slide news__item">
+              <div class="news__card">
+                <div class="news__image">
+                  <img src="img/news/news-9.png" alt="" />
+                  <div class="news__overlay">
+                    <div class="news__more">Подробнее</div>
+                  </div>
+                  <div class="news__date">
+                    <span>23</span>
+                    <small>04</small>
+                    <small>2004</small>
+                  </div>
+                </div>
+                <div class="news__content">
+                  <h3 class="news__name">Окно-иллюзия</h3>
+                  <p class="news__text">
+                    демонстрационная модель создаёт иллюзию настоящего пейзажа
+                    за стеной — от горных вершин до подводного мира — без
+                    использования проекторов.
+                  </p>
+                </div>
+                <div class="news__bottom-line"></div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-scrollbar news-scrollbar"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer__logo-box">
+        <img src="img/logo.png" alt="" />
+      </div>
+      <div class="container">
+        <div class="footer__row">
+          <nav class="footer__nav">
+            <a href="#">О компании</a>
+            <a href="#">Продукция</a>
+            <a href="#">Наши работы</a>
+            <a href="#">Услуги</a>
+            <a href="#">Производство</a>
+            <a href="#">Сотрудничество</a>
+            <a href="#">Обсада</a>
+          </nav>
+          <div class="footer__contacts">
+            <div class="footer__info">
+              <div class="footer__phone">8 (495) 640-24-86</div>
+              <a href="mailto:mail@evroobsada.ru" class="footer__email">
+                mail@evroobsada.ru
+              </a>
+            </div>
+            <div class="footer__socials">
+              <a href="#"><img src="icons/footer/wa.png" alt="" /></a>
+              <a href="#"><img src="icons/footer/tg.png" alt="" /></a>
+              <a href="#"><img src="icons/footer/vk.png" alt="" /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="callback-modal" id="callbackModal">
+      <div class="callback-modal__overlay"></div>
+      <div class="callback-modal__content">
+        <button class="callback-modal__close" id="callbackClose">×</button>
+        <h2 class="callback-modal__title">
+          <span>ОБРАТНЫЙ ЗВОНОК</span>
+        </h2>
+        <form class="callback-form">
+          <div class="callback-input callback-input--name">
+            <img
+              src="icons/user.png"
+              alt=""
+              class="callback-input__icon callback-input__icon--user"
+            />
+            <input type="text" placeholder="Ваши ФИО" />
+          </div>
+          <div class="callback-input callback-input--tel">
+            <img
+              src="icons/tel.png"
+              alt=""
+              class="callback-input__icon callback-input__icon--tel"
+            />
+            <input type="tel" placeholder="Телефон" />
+          </div>
+          <label class="callback-checkbox">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span class="callback-checkbox__text">
+              Принимаю политику конфиденциальности
+            </span>
+          </label>
+          <button type="submit" class="callback-btn">ОТПРАВИТЬ</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
